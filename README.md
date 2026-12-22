@@ -5,16 +5,41 @@ I build software professionally. This is mostly where the side projects end up.
 They tend to start with something I'm curious about — climbing, music, AI, beer —
 and turn into small experiments, tools or things I simply wanted to exist.
 
-<a href="https://klang-theta.vercel.app"><img align="right" width="45%" src="img/klang.jpg" alt="Klang: two open hands in front of a camera, each fingertip glowing in its own colour"></a>
+<a href="https://probablyalive.aiakaki.com"><img align="right" width="45%" src="img/probably-alive.jpg" alt="Probably Alive: a small one-eyed creature beside a glowing animal and a glass prism"></a>
 
-### Klang
+### Probably Alive
+
+Swim around in a world where the weather is three slow waves, honey makes the music
+darker, and every animal is a handful of rules keeping time. It is all arithmetic,
+worked out again for every frame.
+
+[probablyalive.aiakaki.com](https://probablyalive.aiakaki.com)
+
+<br clear="both"><br>
+
+<a href="https://vann.aiakaki.com"><img align="left" width="45%" src="img/vann.jpg" alt="Vann: a school of bigeye trevally turning in a column under the surface"></a>
+
+### Vann
+
+Vann means water. A reef island drawn after Sipadan, and a real dive: take the boat out,
+jump in and swim along the wall, minding your air, your buoyancy and your no-stop time.
+The reef is grown by rules, and the sharks, turtles and barracuda were made by hand.
+Needs a browser with WebGPU.
+
+[vann.aiakaki.com](https://vann.aiakaki.com)
+
+<br clear="both"><br>
+
+<a href="https://vevgaldr.aiakaki.com"><img align="right" width="45%" src="img/klang.jpg" alt="Vevgaldr: two open hands in front of a camera, each fingertip glowing in its own colour"></a>
+
+### Vevgaldr
 
 An instrument you play in the air. Ten fingers, ten voices: stretch a finger to wake
 one, move it to shape its pitch and sound, and let two fingertips meet to trade sounds.
 A camera reads your hands and everything runs in the browser. *(Best on a computer,
 with headphones.)*
 
-[klang-theta.vercel.app](https://klang-theta.vercel.app)
+[vevgaldr.aiakaki.com](https://vevgaldr.aiakaki.com)
 
 <br clear="both"><br>
 
@@ -30,7 +55,7 @@ before a change is saved it shows you everything that change touches. *(Beta.)*
 
 <br clear="both"><br>
 
-<a href="https://figur-gamma.vercel.app"><img align="right" width="45%" src="img/figur.jpg" alt="Figur: an iridescent figure in a black void"></a>
+<a href="https://figur.aiakaki.com"><img align="right" width="45%" src="img/figur.jpg" alt="Figur: an iridescent figure in a black void"></a>
 
 ### Figur
 
@@ -38,11 +63,11 @@ A single figure in a black
 nothing, living a life of its own. Form, light and sound are computed while you watch,
 so no visit is the same. Needs a browser with WebGPU.
 
-[figur-gamma.vercel.app](https://figur-gamma.vercel.app)
+[figur.aiakaki.com](https://figur.aiakaki.com)
 
 <br clear="both"><br>
 
-<a href="https://bygda.vercel.app"><img align="left" width="45%" src="img/bygda.jpg" alt="Bygda: the village of Svartset on a winter night, windows lit"></a>
+<a href="https://bygda.aiakaki.com"><img align="left" width="45%" src="img/bygda.jpg" alt="Bygda: the village of Svartset on a winter night, windows lit"></a>
 
 ### Bygda
 
@@ -52,7 +77,7 @@ and a roof, out of what they know, remember and believe, and out of what they he
 each other. Nothing new appears by itself; someone has to discover it, hear of it, decide
 on it and do the work. *(In Norwegian.)*
 
-[bygda.vercel.app](https://bygda.vercel.app)
+[bygda.aiakaki.com](https://bygda.aiakaki.com)
 
 <br clear="both"><br>
 
@@ -142,6 +167,32 @@ loop you can drag around. Needs a browser with WebGPU.
 
 <br clear="both"><br>
 
+<a href="https://lysverk.aiakaki.com"><img align="left" width="45%" src="img/lysverk.jpg" alt="Lysverk: twelve of the scenes, among them an ocean at sunset, a black hole, a stained-glass window and northern lights"></a>
+
+### Lysverk
+
+A workshop for light: a playground for finding out what is graphically possible, with
+no simulation and no rules from any game. Around 70 scenes run in the browser, each
+trying one idea on the GPU: a black hole, an ocean at sunset, northern lights, a
+stained-glass window. Needs a browser with WebGPU.
+
+[lysverk.aiakaki.com](https://lysverk.aiakaki.com)
+
+<br clear="both"><br>
+
+<a href="https://psychoziser.aiakaki.com"><img align="right" width="45%" src="img/psychoziser.jpg" alt="Psychoziser: a dreamed figure at a table by a window, in green light"></a>
+
+### Psychoziser
+
+A mirror that dreams. An image model running on your own graphics card redraws what the
+camera sees, and the dream goes deeper where you move. The sound is made from what the
+picture does, and the camera image never leaves your machine. *(Needs a camera and
+WebGPU, and downloads 650 MB on the first visit.)*
+
+[psychoziser.aiakaki.com](https://psychoziser.aiakaki.com)
+
+<br clear="both"><br>
+
 ## In the workshop
 
 *Private for now.*
@@ -163,35 +214,13 @@ measurable, on an engine of its own in C++23, Slang and Metal 4.
 
 <br clear="both"><br>
 
-<img align="right" width="45%" src="img/lysverk.jpg" alt="Lysverk: twelve of the scenes, among them an ocean at sunset, a black hole, a stained-glass window and northern lights">
-
-### Lysverk
-
-A workshop for light: a playground for finding out what is graphically possible, with
-no simulation and no rules from any game. Nearly eighty scenes, each one a single shader
-file whose parameters become its control panel: a black hole, an ocean at sunset,
-northern lights, a stained-glass window, a hall of mirrors. A sibling of Svart skog, on
-the same toolchain of C++23, Slang and Metal.
-
-<br clear="both"><br>
-
-<img align="left" width="45%" src="img/blekk.jpg" alt="Blekk: light flowing through a dark room">
+<img align="right" width="45%" src="img/blekk.jpg" alt="Blekk: light flowing through a dark room">
 
 ### Blekk
 
 A horror game of light and shadow with nothing made by hand. You walk a
 maze with a lantern full of light that flows, and something in the dark drinks it.
 The rooms grow, and the sound is made by whatever is happening.
-
-<br clear="both"><br>
-
-<img align="right" width="45%" src="img/psychoziser.jpg" alt="psychoziser: the image above its control panel">
-
-### psychoziser
-
-An audiovisual instrument in the browser: an analogue-style panel
-where you shape a psychedelic image and its sound by hand. A control panel you get
-good at without ever quite figuring out.
 
 <br clear="both"><br>
 
