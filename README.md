@@ -5,6 +5,19 @@ I build software professionally. This is mostly where the side projects end up.
 They tend to start with something I'm curious about — climbing, music, AI, beer —
 and turn into small experiments, tools or things I simply wanted to exist.
 
+<a href="https://inni-alt.aiakaki.com"><img align="left" width="45%" src="img/inni-alt.jpg" alt="Inni alt: lost socks on holiday at a beach, with a small red ball among them"></a>
+
+### Inni alt
+
+Inni alt means inside everything. You are a small red ball, and whatever you swim into
+has a world in it: in the lava lamp you are the lava, in the washing machine the lost
+socks are on holiday, and under a bed of pins something opens one eye. Take a piece of
+each world home and build something odd.
+
+[inni-alt.aiakaki.com](https://inni-alt.aiakaki.com)
+
+<br clear="both"><br>
+
 <a href="https://probablyalive.aiakaki.com"><img align="right" width="45%" src="img/probably-alive.jpg" alt="Probably Alive: a small one-eyed creature beside a glowing animal and a glass prism"></a>
 
 ### Probably Alive
